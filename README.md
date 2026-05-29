@@ -1,6 +1,10 @@
 # 🩺 DermoScan — Classificação Avançada de Lesões Dermatológicas com Deep Learning
 
-O **DermoScan** é um ecossistema de Inteligência Artificial focado no suporte à decisão clínica e triagem populacional de lesões cutâneas. Utilizando arquiteturas de redes neurais convolucionais (CNNs) de última geração e técnicas avançadas de Visão Computacional, o sistema analisa imagens dermatoscópicas para categorizar anomalias na pele em 7 diagnósticos possíveis, mitigando de forma agressiva o risco de falsos negativos na detecção do Melanoma.
+> ⚠️ **Nota:** Este repositório reflete uma versão de testes e desenvolvimento contínuo, não correspondendo ao projeto final homologado.
+
+O **DermoScan** é um ecossistema de Inteligência Artificial focado no suporte à decisão clínica e triagem populacional de lesões cutâneas. Desenvolvido como projeto prático no âmbito da **Residência em IA do SiDi**, este repositório concentra a etapa de Machine Learning (ML) do ecossistema para fins de experimentação e validação.
+
+Utilizando arquiteturas de redes neurais convolucionais (CNNs) de última geração e técnicas avançadas de Visão Computacional, o modelo analisa imagens dermatoscópicas para categorizar anomalias na pele em 7 diagnósticos possíveis, mitigando de forma agressiva o risco de falsos negativos na detecção do Melanoma.
 
 ---
 
